@@ -1,0 +1,32 @@
+# PyInstaller / Python build artifacts
+build/
+dist/
+*.spec
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+
+# Bundled MAME tools (user-supplied; do not commit)
+MAME/
+mame/
+chdman.exe
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
